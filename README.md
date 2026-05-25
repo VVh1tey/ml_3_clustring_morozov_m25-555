@@ -42,7 +42,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn umap-learn hdbscan plot
 ```
 
 Открыть `final_solution.ipynb` в Jupyter. Все ячейки воспроизводимы при последовательном запуске (`RANDOM_STATE = 42`).
-Данные: `data.csv` в корне репозитория.
+Данные: `data.csv` скачать и положить в корень репозитория.
 
 ## Что можно улучшить
 
